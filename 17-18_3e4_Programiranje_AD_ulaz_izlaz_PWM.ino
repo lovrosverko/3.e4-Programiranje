@@ -1,6 +1,6 @@
 /* =====================================================================
    PROJEKT: PWM regulacija snage trosila s tipkalom i potenciometrom
-   PREDMET: Programiranje | RAZRED: 3.e4
+   PREDMET: Programiranje | RAZRED: 3.e4 | BLOK-SAT: 17-18
    OPIS:    Upravljanje svjetlinom LED diode (PWM) pomocu potenciometra
             uz ukljucivanje i iskljucivanje sustava tipkalom
             (detekcija silaznog brida) te telemetrijski ispis.
