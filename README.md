@@ -26,8 +26,8 @@ Službeni repozitorij izvornih C++ kodova, laboratorijskih vježbi i nastavnih m
 * **17 – 18:** Digitalni ulazi s internim priteznim otpornikom (`INPUT_PULLUP`), detekcija promjene stanja (silazni brid), uklanjanje titranja kontakta i analogna izlazna regulacija pomoću PWM signala (`analogWrite`).
 * **19 – 20:** Statički tipovi podataka (`char`, `bool`, `byte`, `int`, `unsigned int`, `long`, `unsigned long`, `float`), sprječavanje preljeva (*overflow*), izbjegavanje dinamičke alokacije (`String`) i mjerenje zauzeća SRAM memorije operatorom `sizeof()`.
 * **21 – 22:** Ponavljanje tipova podataka i aritmetički operatori kroz elektrotehničke proračune (pretvorba mjernih jedinica, znanstveni zapis `47e-6`, sprječavanje međupreljeva sufiksom `UL`, RC vremenska konstanta, 10-bitni ADC, regulator napona 7805).
-* **23 – 24:** Kontrola toka: višestruko uvjetno grananje `if - else if - else`, logički operatori `&&` i `||`, ciklički brojači pomoću operatora ostatka pri dijeljenju (`%`) te višestruki odabir `switch - case` (`break` i `default`).
-* **25 – 26:** Programske petlje s unaprijed poznatim brojem ponavljanja (`for` petlja) – upravljanje nizovima LED dioda, svjetlosni efekti i postupno mijenjanje PWM ispune.
+* **23 – 24:** Kontrola toka: višestruko uvjetno grananje `if - else if - else` i logički operatori `&&` i `||` (dvoručna sigurnosna kontrola stroja s dva tipkala i signalnim LED diodama).
+* **25 – 26:** Kontrola toka i brojačke petlje: ciklički brojači pomoću operatora ostatka pri dijeljenju (`%`), višestruki odabir `switch - case` (`break` i `default`) te brojačka `for` petlja (uzlazna i silazna petlja – birač načina rada uređaja, svjetlosni trkač i signalizacija alarma).
 * **27 – 28:** Programske petlje s uvjetom (`while` i `do-while`) – čekanje na vanjski događaj, zaštitni uvjeti i sprječavanje beskonačnih blokada programa.
 * **29 – 30:** Neblokirajuće vremensko upravljanje pomoću funkcije `millis()` – istovremeno izvođenje više neovisnih procesa bez upotrebe funkcije `delay()`.
 * **31 – 32:** Vlastite korisničke funkcije (`void` funkcije i funkcije s povratnom vrijednošću i parametrima) – modularno oblikovanje i preglednost koda.
